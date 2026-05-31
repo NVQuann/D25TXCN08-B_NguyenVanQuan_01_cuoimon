@@ -1,0 +1,56 @@
+[
+  {
+    "ma_ct": "CR7",
+    "ten_ct": "Ronaldo",
+    "so_tran": 20,
+    "ban_thang": 15,
+    "kien_tao": 5,
+    "diem_thanh_tich": 35,
+    "danh_hieu": "Bac"
+  },
+  {
+    "ma_ct": "M10",
+    "ten_ct": "Messi",
+    "so_tran": 18,
+    "ban_thang": 12,
+    "kien_tao": 10,
+    "diem_thanh_tich": 34,
+    "danh_hieu": "Bac"
+  },
+  {
+    "ma_ct": "MB7",
+    "ten_ct": "Mbappe",
+    "so_tran": 15,
+    "ban_thang": 9,
+    "kien_tao": 4,
+    "diem_thanh_tich": 22,
+    "danh_hieu": "Bac"
+  },
+  {
+    "ma_ct": "NM9",
+    "ten_ct": "Neymar",
+    "so_tran": 10,
+    "ban_thang": 4,
+    "kien_tao": 6,
+    "diem_thanh_tich": 14,
+    "danh_hieu": "Dong"
+  },
+  {
+    "ma_ct": "LM11",
+    "ten_ct": "Leroy",
+    "so_tran": 12,
+    "ban_thang": 2,
+    "kien_tao": 3,
+    "diem_thanh_tich": 7,
+    "danh_hieu": "Dong"
+  },
+  {
+    "ma_ct": "10",
+    "ten_ct": "quan",
+    "so_tran": 90,
+    "ban_thang": 10000,
+    "kien_tao": 7000,
+    "diem_thanh_tich": 27000,
+    "danh_hieu": "Vang"
+  }
+]
